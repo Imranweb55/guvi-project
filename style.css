@@ -1,0 +1,497 @@
+html{
+    font-size: 10px;
+}
+body{
+    padding: 0;
+    margin: 0;
+    font-family: system-ui, sans-serif;
+}
+/* ---------- header style ---------- */
+.header{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    box-shadow: 1px 0px 4px #aaaaaa;
+    background-color: #ffffff;
+    z-index: 9999;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: 0 32px;
+    align-items: center;
+}
+.logo{
+    width: 20rem;
+    height: 4.1rem;
+}
+.left-side-bars{
+    display: flex;
+    height: 56px;
+    gap: 25px;
+    padding-top: 10px;
+}
+.guvi-rate-coin{
+    display: flex;
+    justify-content: center;
+    height: 48px;
+    background-color: #f6f7f8;
+    box-sizing: border-box;
+    border-radius: 1.6rem;
+    padding: 0 16px;
+}
+.guvi-rate-coin:hover{
+    background-color: #d6fbd6;
+}
+.guvi-rate-coin-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.sprite-div1{
+    width: 23px;
+    height: 24px;
+    background-image: url("spirt-icons.png");
+    background-position: 0 0;
+}
+.guvi-rate-coin span{
+    font-size: 16px;
+    font-style: "DM sans", system-ui, sans-serif;
+}
+.guvi-increment img{
+    width: 24px;
+    height: 24px;
+}
+.guvi-increment{
+    display: flex;
+    background-color: #f6f7f8;
+    border-radius: 1.6rem;
+    height: 48px;
+    padding: 0 16px;
+    align-items: center;
+    box-sizing: border-box;
+    gap: 16px;
+    cursor: pointer;
+}
+.guvi-increment p{
+    font-size: 20px;
+}
+ .map{
+    width: 24px;
+    height: 24px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.map:hover{
+    content: url('map-icon.webp');
+}
+.account-div img{
+    width: 26px;
+    height: 26px;
+}
+.account-div {
+    display: flex;
+    padding: 0 5px;
+    align-items: center;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+.down-arrow{
+    position: relative;
+    top: 12px;
+    right: 28px;
+    font-size: 25px;
+    color: grey;
+    cursor: pointer;
+}
+/* ------------ side-bar-style -------------- */
+.side-nav-bar{
+    position: fixed;
+    top: 74px;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    width: 70px;
+    height: 100vh;
+    box-shadow: 1px 0px 05px #aaaaaa;
+    background-color: #ffffff;
+}
+
+.side-nav-bar:hover{
+    width: 200px;
+}
+.side-nav-bar:hover .hover-class{
+    display: block;
+}
+.courses-div{
+    display: flex;
+    padding: 17.5px 20px;
+    cursor: pointer;
+}
+.hover-class{
+    display: none;
+    margin-left: 30px;
+    font-size: 18px;
+}
+.courses-div:hover .hover-class{
+    display: block;
+    color: green;
+}
+.course-icon{
+    width: 24px;
+    height: 24px;
+    background-image: url('icons.svg');
+}
+.border-class{
+    border-left: 5px solid #0dba4b;
+}
+/* ----------- sprite-img1 ----------- */
+.sprite-img1{
+    background-position-x: 0px;
+}
+.courses-div:hover .sprite-img1{
+    background-position-x: 24px;
+}
+/* ------------ sprite-img2 ------------ */
+.sprite-img2{
+    background-position-y: -45px;
+}
+.courses-div:hover .sprite-img2{
+    background-position-x: 24px;
+}
+/* ------------ sprite-img3 -------------- */
+.sprite-img3{
+    background-position-y: -92px;
+}
+.courses-div:hover .sprite-img3{
+    background-position-x: 24px;
+}
+/* --------- sprite-img4 ------------ */
+.sprite-img4{
+    background-position-y: -140px;
+}
+.courses-div:hover .sprite-img4{
+    background-position-x: 24px;
+}
+/* ------------ sprite-img5 -------------- */
+.sprite-img5{
+    background-position-y: -189px;
+}
+.courses-div:hover .sprite-img5{
+    background-position-x: 24px;
+}
+/* ------------- sprite-img6 ------------- */
+.sprite-img6{
+    background-position-y: -142px;
+}
+.courses-div:hover .sprite-img6{
+    background-position-x: 24px;
+}
+/* ----------- sprite-img7 ----------- */
+.sprite-img7{
+    background-position-y: -245px;
+}
+.courses-div:hover .sprite-img7{
+    background-position-x: 24px;
+}
+/* --------- sprite-img8 --------- */
+.sprite-img8{
+    background-position-y: -245px;
+}
+.courses-div:hover .sprite-img8{
+    background-position-x: 24px;
+}
+/* ---------- sprite-img8 ---------- */
+.sprite-img8{
+    background-position-y: -293px;
+}
+.courses-div:hover .sprite-img8{
+    background-position-x: 24px;
+}
+/* ----------- sprite-img9 ------------- */
+.sprite-img9{
+    background-position-y: -342px;
+}
+.courses-div:hover .sprite-img9{
+    background-position-x: 24px;
+}
+/* ----------- sprite-img10 --------- */
+.sprite-img10{
+    background-position-y: -390px;
+}
+.courses-div:hover .sprite-img10{
+    background-position-x: 24px;
+}
+/* --------- second header ------------- */
+.body-div{
+    margin-left: 70px;
+    margin-top: 74px;
+}
+/* ---------- left-nav-bar -------------------- */
+.second-nav{
+    display: flex;
+    justify-content: space-between;
+    height: 74px;
+    align-items: center;
+    padding: 0 32px;
+    box-shadow: 1px 0px 5px #aaaaaa;
+}
+.left-side-second-nav a{
+    text-decoration: none;
+    font-size: 1.9em;
+    padding: 1.1em 1em;
+    margin: 0 0.8em;
+    cursor: pointer;
+}
+.border-class1{
+    border-bottom: 5px solid #0dba4b;
+}
+
+/* -------------- right-second-nav-bar -------------- */
+.right-side-second-nav{
+    display: flex;
+    gap: 1.5em;
+}
+.first-box{
+    padding: 0.6em 1.2em;
+    font-size: 1.6em;
+    color: #707070;
+    text-align: center;
+    border: 0.1px solid #a4a4a4;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.third-box{
+    border: 1px solid #a4a4a4;
+    border-radius: 5px;
+    padding: 4px 10px;
+}
+.input-box1{
+    width: 202px;
+    height: 32px;
+    padding: 4px 24px 4px 8px;
+    border: none;
+}
+.third-box i{
+    font-size: 1.8em;
+    color: #a4a4a4;
+}
+/* ----------- languages-part ------------- */
+.languages-top-part{
+    padding: 2em 3.5em;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-y: hidden;
+     white-space: nowrap;  
+}
+.languages-top-part h2{
+    font-size: 2em;
+    margin-bottom: 1.6em;
+    color: #707070;
+    font-weight: 600;
+}
+.all-languages a{
+    text-decoration: none;
+    font-size: 1.6em;
+    padding: 0.6em;
+    border: 0.1px solid #cbcbcb;
+    border-radius: 10px;
+    margin-right: 0.6em;
+    color: #3e3e3e;
+    font-weight: 500;
+}
+.hover{
+    background-color: #cdfbcc;
+}
+.all-languages a:hover{
+    background-color: #bdffbc;
+}
+.languages-top-part::-webkit-scrollbar-thumb {
+  background-color: #ccc;        /* scrollbar color */
+  border-radius: 10px;
+}
+/* ------------------ cards-part ------------------------- */
+.body-cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.8em;
+    padding: 1em 0 0 2.6em;
+    cursor: pointer;
+}
+.card1:hover{
+    box-shadow: 1px 1px 20px #949494;
+}
+.card1 img{
+    width: 43em;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.contents{
+    padding: 2em;
+    margin-top: -35px;
+}
+.contents a{
+    text-decoration: none;
+    font-size: 1.4em;
+    background-color: blue;
+    color: #ffffff;
+    padding: 0.4em 1.7em;
+    border-radius: 6px;
+
+}
+.contents h3{
+    font-size: 2em;
+    color: #5a5a5a;
+}
+.contents span{
+    font-size: 1.4em;
+    color: #949494;
+    margin: 0 0.5em;
+}
+.contents p{
+    font-size: 1.6em;
+    color: rgb(2, 213, 2);
+    font-weight: 800;
+}
+.certificate{
+    font-size: 1.4em;
+    text-align: center;
+    background-color: #c1e2ff;
+    margin-top: -10px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding: 0.4em;
+}
+.view-btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5em;
+}
+.view-btn button{
+    font-size: 1.6em;
+    padding: 0.8em 1.6em;
+    background-color: #fff;
+    border: 0.1px solid #000;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.view-btn button:hover{
+    background-color: #000;
+    color: #fff;
+}
+.chat-with-us{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+}
+.chat-with-us img{
+    width: 15em;
+    height: 15em;
+}
+/* ----------- browse-part -------------------- */
+.browse-part{
+    margin: 4em 0 4em 2em;
+}
+.browse-part h2{
+    font-size: 2.3em;
+    color: #acb1b5;
+}
+.browse-part button{
+    padding: 3em 3em 3em 0.3em;
+    margin: 0 0.4em;
+    font-size: 2em;
+    color: #fff;
+    background-image: url('card2.avif');
+    border-radius: 15px;
+    cursor: pointer;
+}
+/* ------------------------ footer-part --------------------------- */
+.footer-part{
+    background-color: #2b2b2b;
+}
+.top-footer{
+    display: flex;
+    justify-content: center;
+    column-gap: 7em;
+    padding: 6em 4em 3em 4em;
+}
+.column-1{
+    display: flex;
+    flex-direction: column;
+    row-gap: 2em;
+}
+.column-1 a{
+    text-decoration: none;
+    font-size: 1.6em;
+    color: #acb1b5;
+}
+.white-color{
+    color: #fff !important;
+    font-weight: 700;
+}
+hr{
+    width: 60%;
+    background-color: #fff;
+}
+/* -------------- middle-footer -----------------*/
+.middle-footer{
+    display: flex;
+    justify-content: center;
+    gap: 4em;
+    padding: 3em 0;
+}
+.middle-footer-content{
+    width: 69.9em;
+}
+.middle-footer-content a img{
+    width: 30em;
+}          
+.middle-footer-content p{
+    font-size: 1.6em;
+    color: #acb1b5; 
+}
+.social-media img{
+    width: 4em;
+    height: 4em;
+    margin: 0.4em;
+    cursor: pointer;
+}
+.social-media p{
+    font-size: 1.6em;
+}
+.download-app{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    cursor: pointer;
+}
+.download-app img{
+    width: 16em;
+}
+.download-app a{
+    text-decoration: none;
+    font-size: 1.6em;
+    color: #fff;
+    border: 1px solid #fff;
+    text-align: center;
+    padding: 0.9em;
+}
+.bottom-footer{
+    text-align: right;
+    margin-right: 33em;
+    padding: 2em 0 4em 0;
+}
+.bottom-footer a{
+    font-size: 1.6em;
+    color: #acb1b5;
+    margin-right: 2em;
+    margin-top: 2em 0 3em 0;
+}
+.text-dec{
+    text-decoration: none;
+}
